@@ -1,0 +1,15 @@
+id,section,name_en,name_zh,desc_en,desc_zh,price,tags,sold_out
+nasi-telang,rice,Nasi telang set,蓝花饭套餐,"Butterfly-pea rice with sambal prawns, half an egg, cucumber and calamansi","蝶豆花煮的蓝饭，配参巴虾、半颗蛋、黄瓜和酸柑",24.90,spicy,no
+laksa,rice,Laksa lemak,椰浆叻沙,"Coconut broth, rice noodles, prawns, tofu puffs and torch ginger","椰浆汤、粗米粉、虾、豆卜，撒上姜花",19.90,spicy,no
+nasi-ulam,rice,Nasi ulam,香草拌饭,"Cold rice tossed with eleven finely cut herbs and toasted coconut","凉饭拌十一种细切香草，加炒香的椰丝",17.90,veg,no
+mee-siam,rice,Mee siam,暹罗米粉,"Rice vermicelli fried in tamarind and soybean paste, with egg and chives","亚参和豆酱炒的细米粉，配蛋和韭菜",15.90,spicy,no
+kapitan,pot,Chicken kapitan,甲必丹咖喱鸡,"Two drumsticks in a thick lime-leaf and candlenut curry, with potato","两只鸡腿，疯柑叶和石栗熬的浓咖喱，加马铃薯",28.90,spicy,no
+asam-prawns,pot,Asam prawns,亚参虾,"Six large prawns fried in tamarind until the shells catch","六只大虾裹上亚参汁，煎到虾壳微焦",36.90,,no
+pongteh,pot,Ayam pongteh,豆酱焖鸡,"Chicken braised with fermented soybean, shiitake and potato","豆酱焖鸡，加香菇和马铃薯",27.90,,no
+chap-chye,pot,Nyonya chap chye,娘惹杂菜,"Cabbage, glass noodles, mushroom, carrot and tofu puffs","包菜、冬粉、香菇、木耳、红萝卜和豆卜",18.90,veg,no
+jiu-hu-char,small,Jiu hu char,鱿鱼炒沙葛,"Shredded yam bean and dried squid, wrapped in lettuce","沙葛丝炒鱿鱼丝，用生菜包着吃",16.90,,no
+pie-tee,small,Pie tee,小金杯,"Four crisp cups filled with braised yam bean, a prawn on each","四个脆杯，装焖沙葛，每杯一只虾",14.90,,no
+acar,small,Acar awak,娘惹阿杂,"Pickled cucumber, carrot and pineapple with peanut and sesame","腌黄瓜、红萝卜和黄梨，拌花生和芝麻",8.90,veg spicy,no
+kuih,sweet,Kuih plate,娘惹糕拼盘,"Kuih lapis, seri muka, pulut tai tai, ang ku and onde-onde","千层糕、香兰糯米糕、蓝花糯米糕、红龟糕和椰糖丸",15.90,veg,no
+cendol,sweet,Cendol,煎蕊,"Pandan jelly, palm sugar, coconut milk and red beans over ice","香兰粉条、椰糖、椰浆和红豆，加冰",9.90,veg,no
+pea-soda,sweet,Blue pea soda,蓝花酸柑苏打,"Butterfly pea, calamansi and soda. Stir it and it turns purple","蝶豆花、酸柑和苏打水，搅一搅会变紫",11.90,veg,no

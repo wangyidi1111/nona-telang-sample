@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nona Telang restaurant</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A small Nyonya kitchen in George Town. See the menu and book a table on WhatsApp. Sample website by ACHENG STUDIO.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nona Telang: a sample restaurant website">
+<meta property="og:description" content="Menu in English and Chinese, opening hours and WhatsApp booking. Made by ACHENG STUDIO; the restaurant is made up.">
+<meta property="og:url" content="https://nona-telang-sample.onrender.com/">
+<meta property="og:image" content="https://nona-telang-sample.onrender.com/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/flower.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;500;700&family=Noto+Sans+SC:wght@400;700&family=Noto+Serif+SC:wght@900&display=swap">
+<style>
+:root{color-scheme:light;--blue:#2B36A8;--deep:#1D2580;--pink:#FFD3DC;--red:#D3242B;--ink:#1B1F4B;--soft:#4B5080;--yellow:#FFDF7E;--line:#D9DCF0;
+  --head:Caprasimo,"Noto Serif SC","Songti SC",Georgia,serif;--body:Figtree,"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
+[data-lang=en] [lang=zh],[data-lang=zh] [lang=en]{display:none!important}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+[data-lang=zh] :is(h1,h2,h3){font-weight:900;line-height:1.22;word-break:keep-all}
+h2{font-size:clamp(32px,4.6vw,50px)}
+p{margin:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border:0;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.line{background:none;box-shadow:inset 0 0 0 2px currentColor}
+
+/* first screen */
+.hero{position:relative;background:var(--blue);color:#fff;overflow:hidden;min-height:min(860px,96svh);display:flex;flex-direction:column}
+.hero :focus-visible{outline-color:var(--yellow)}
+.top{position:relative;z-index:2;display:flex;align-items:center;gap:28px;padding-block:18px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--head);font-size:23px;line-height:1.05;margin-right:auto}
+.logo img{width:46px;height:46px;padding:5px;border-radius:50%;background:var(--pink)}
+.logo small{display:block;font:700 14px/1.3 var(--body)}
+.top nav{display:flex;gap:26px}
+.top nav a{text-decoration:none;font-weight:500;padding:10px 0}
+.top nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.lang{display:flex;border-radius:999px;background:var(--deep);padding:4px}
+.lang button{min-width:48px;min-height:40px;border:0;border-radius:999px;background:none;font-weight:700;font-size:15px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--blue)}
+.table{position:absolute;width:min(1120px,66vw);left:43%;top:92px;pointer-events:none}
+.say{position:relative;z-index:1;margin-block:auto;padding-block:30px 60px}
+.say>*{max-width:min(500px,34vw)}
+h1{font-size:clamp(36px,4.5vw,60px)}
+.say p{font-size:19px;margin-top:20px;color:#E3E6FF}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.open{display:inline-flex;align-items:center;gap:10px;margin-top:26px!important;font-weight:700;font-size:16px!important;color:#fff!important}
+.open i{width:12px;height:12px;border-radius:50%;background:#FF8FA6;flex:none}
+.open.yes i{background:#8BE28B}
+
+/* menu */
+.menu{padding-block:clamp(48px,7vw,96px)}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 32px}
+.pick button{min-height:46px;padding:8px 18px;border:2px solid var(--line);border-radius:999px;background:#fff;font-weight:700;font-size:16px;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.pick .diet[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.pick span{flex-basis:0;border-left:2px solid var(--line);margin-inline:4px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 22px;list-style:none;margin:0;padding:0}
+.dish .pic{background:var(--g);border-radius:22px;overflow:hidden;aspect-ratio:1;position:relative}
+.dish img{width:100%;height:100%;object-fit:contain;transform:scale(1.06);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.dish:hover img{transform:scale(1.12) rotate(9deg)}
+.dish h3{font-size:22px;margin-top:14px}
+.dish .other{font-size:15px;color:var(--soft)}
+.dish .d{font-size:16px;margin-top:6px;color:#33386B}
+.dish .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:8px}
+.dish b{font-size:19px;color:var(--red);font-variant-numeric:tabular-nums}
+.dish .tag{font-size:14px;font-weight:700;color:var(--soft)}
+.dish.out img{filter:grayscale(1);opacity:.45}
+.dish.out .pic::after{content:attr(data-out);position:absolute;inset:auto 12px 12px;padding:9px;border-radius:12px;background:var(--ink);color:#fff;font-weight:700;font-size:15px;text-align:center}
+.dish.out b{color:var(--soft);text-decoration:line-through}
+.none{padding:40px 0;color:var(--soft)}
+
+/* story */
+.story{background:var(--pink);overflow:hidden}
+.story .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,80px);align-items:center;padding-block:clamp(40px,5vw,72px)}
+.story img{width:116%;max-width:none;margin-left:-16%}
+.story p{margin-top:18px;max-width:34em}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:12px clamp(20px,3vw,44px);margin:30px 0 0}
+.facts dt{font-size:15px;line-height:1.35;color:#5B2A48;max-width:9.5em}
+.facts dd{margin:0;order:-1;font:400 clamp(26px,2.7vw,36px)/1 var(--head);color:var(--blue)}
+.facts div{display:flex;flex-direction:column;gap:8px}
+
+/* visit and booking */
+.visit{background:var(--blue);color:#fff}
+.visit :focus-visible{outline-color:var(--yellow)}
+.visit .wrap{display:grid;grid-template-columns:1fr minmax(0,560px);gap:clamp(32px,6vw,90px);padding-block:clamp(48px,7vw,96px);align-items:start}
+.hours{width:100%;max-width:440px;border-collapse:collapse;margin:26px 0;font-variant-numeric:tabular-nums}
+.hours td{padding:9px 0;border-bottom:1px solid #5660C9}
+.hours td:last-child{text-align:right}
+.hours .now td{font-weight:700;color:var(--yellow)}
+.visit address{font-style:normal;margin-bottom:22px;max-width:30em}
+form{background:#fff;color:var(--ink);border-radius:26px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form :focus-visible{outline-color:var(--red)}
+form h2{grid-column:1/-1;font-size:clamp(27px,3vw,36px)}
+form label{display:block;font-weight:700;font-size:15px}
+form .full{grid-column:1/-1}
+form :is(input,select,textarea){display:block;width:100%;min-height:50px;margin-top:6px;padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:#fff;font-size:17px;font-weight:400}
+form textarea{resize:vertical;min-height:50px;line-height:1.4}
+.say-it{grid-column:1/-1;background:#DDF7C8;border-radius:16px 16px 4px 16px;padding:13px 16px;font-size:16px;white-space:pre-line;color:#16331A}
+.warn{grid-column:1/-1;color:var(--red);font-weight:700;font-size:16px}
+form .btn{grid-column:1/-1}
+form .btn[aria-disabled=true]{background:#8A8FB5;pointer-events:none}
+.hint{grid-column:1/-1;font-size:15px;color:var(--soft)}
+
+/* for the owner: not part of a real site */
+.owner{background:var(--yellow)}
+.owner .wrap{display:grid;grid-template-columns:1fr minmax(0,430px);gap:clamp(28px,6vw,90px);padding-block:clamp(48px,6vw,84px);align-items:center}
+.owner p{margin-top:18px;max-width:32em}
+.owner .btn{margin-top:26px;background:var(--ink)}
+.phone{background:var(--ink);border-radius:40px;padding:12px;width:100%;max-width:430px;margin-inline:auto}
+.sheet{background:#fff;border-radius:29px;overflow:hidden}
+.sheet header{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#1C7C47;color:#fff;padding:15px 18px;font-weight:700}
+.sheet header span{font-weight:500;font-size:14px}
+.sheet .r{display:grid;grid-template-columns:minmax(0,1fr) 92px 74px;align-items:center;gap:8px;padding:6px 14px;border-bottom:1px solid #E3E6EE;font-size:16px}
+.sheet .r.h{font-size:13px;font-weight:700;color:#545A73;background:#F2F5F3;padding-block:8px}
+.sheet input[type=number]{width:100%;min-height:44px;border:2px solid var(--line);border-radius:10px;padding:6px 8px;font-size:16px;text-align:right;font-variant-numeric:tabular-nums}
+.sheet label{display:grid;place-items:center;min-height:44px;cursor:pointer}
+.sheet input[type=checkbox]{width:26px;height:26px;accent-color:var(--red);cursor:pointer}
+
+footer{background:var(--deep);color:#fff;padding-block:44px max(44px,env(safe-area-inset-bottom))}
+footer .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:30px;align-items:center}
+footer p{color:#D5D9FF;font-size:16px;max-width:44em}
+.bar{display:none}
+
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.top nav{display:none}}
+@media(max-width:820px){
+  .hero{min-height:0}
+  .table{position:relative;left:auto;top:auto;width:128%;max-width:none;margin:0 -34% -30% 2%;order:3}
+  .say{margin:0;padding-block:22px 26px}.say>*{max-width:34em}
+  .story .wrap,.visit .wrap,.owner .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
+  .story img{width:112%;margin:0 -6%}
+  .bar{position:fixed;z-index:9;inset:auto 0 0;display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -4px 20px rgba(29,37,128,.18)}
+  .bar a{display:grid;place-items:center;min-height:48px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px;color:var(--blue)}
+  .bar a:nth-child(2){background:var(--red);color:#fff}
+  footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+}
+@media(max-width:620px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+  .dish .pic{border-radius:18px}.dish h3{font-size:19px;margin-top:11px}.dish .d{font-size:15px;line-height:1.42}
+  .pick{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(-1*max(5vw,18px));padding:4px max(5vw,18px);scrollbar-width:none}.pick button{flex:none}
+  .logo{font-size:20px}.logo img{width:42px;height:42px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="hero" id="top">
+  <div class="wrap top" style="width:100%">
+    <a class="logo" href="#top"><img src="img/flower.svg" alt=""><span>Nona Telang<small>蓝花娘惹</small></span></a>
+    <nav aria-label="Main">
+      <a href="#menu"><span lang="en">Menu</span><span lang="zh">菜单</span></a>
+      <a href="#story"><span lang="en">Our kitchen</span><span lang="zh">我们的厨房</span></a>
+      <a href="#visit"><span lang="en">Hours and booking</span><span lang="zh">营业时间和订位</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language 语言"><button id="to-en" type="button" aria-pressed="true">EN</button><button id="to-zh" type="button" aria-pressed="false">中文</button></div>
+  </div>
+  <img class="table" src="img/table.svg" width="1200" height="1200" alt="A round pink table seen from above: blue rice with sambal prawns, a bowl of laksa, kuih on a banana leaf, cendol and blue pea soda">
+  <div class="wrap say" style="width:100%">
+    <h1><span lang="en">Blue rice, slow curries and kuih steamed before sunrise</span><span lang="zh">蓝花饭、<wbr>慢炖咖喱，<wbr>还有天亮前<wbr>蒸好的娘惹糕</span></h1>
+    <p><span lang="en">A small Nyonya kitchen in George Town. Walk in, or send us a WhatsApp and we will hold a table.</span><span lang="zh">乔治市的一家小娘惹厨房。直接来吃，或者发个 WhatsApp，我们替你留位。</span></p>
+    <p class="open" id="open"><i></i><span></span></p>
+    <div class="go">
+      <a class="btn" href="#book"><span lang="en">Book a table</span><span lang="zh">订位</span></a>
+      <a class="btn line" href="#menu"><span lang="en">See the menu</span><span lang="zh">看菜单</span></a>
+    </div>
+  </div>
+</div>
+
+<main>
+<section class="menu wrap" id="menu">
+  <h2><span lang="en">Menu</span><span lang="zh">菜单</span></h2>
+  <div class="pick" id="pick" role="group" aria-label="Filter the menu 筛选菜单"></div>
+  <ul class="grid" id="grid"></ul>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <img src="img/mortar.svg" width="900" height="700" loading="lazy" alt="A granite mortar full of red spice paste, with chillies, shallots, turmeric, candlenuts and lemongrass around it">
+    <div>
+      <h2><span lang="en">The spice paste is pounded by hand every morning</span><span lang="zh">香料每天早上<wbr>手工舂</span></h2>
+      <p><span lang="en">Chilli, shallot, fresh turmeric, candlenut, lemongrass and roasted belacan go into one granite mortar. A blender would be faster. It would also make the curry taste thin.</span><span lang="zh">辣椒、小红葱、鲜黄姜、石栗、香茅和烤过的峇拉煎，全放进一个石臼。用搅拌机当然更快，可是咖喱就不香了。</span></p>
+      <p><span lang="en">The recipes were our grandmother’s. She cooked for a family of fourteen, and we have kept the kitchen about that size.</span><span lang="zh">食谱是外婆留下的。她当年给一家十四口人煮饭，我们的厨房也一直不大。</span></p>
+      <dl class="facts">
+        <div><dt><span lang="en">at the mortar each day</span><span lang="zh">每天舂香料</span></dt><dd><span lang="en">40&nbsp;min</span><span lang="zh">40 分钟</span></dd></div>
+        <div><dt><span lang="en">for the laksa broth</span><span lang="zh">熬一锅叻沙汤</span></dt><dd><span lang="en">4&nbsp;hours</span><span lang="zh">4 小时</span></dd></div>
+        <div><dt><span lang="en">so do book at weekends</span><span lang="zh">周末请先订位</span></dt><dd><span lang="en">32&nbsp;seats</span><span lang="zh">32 个座位</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div>
+      <h2><span lang="en">Hours and directions</span><span lang="zh">营业时间和地址</span></h2>
+      <table class="hours" id="hours"></table>
+      <address><span lang="en">18 Lebuh Telang, George Town, Penang. Street parking is free after 6pm.</span><span lang="zh">槟城乔治市 Lebuh Telang 18 号。傍晚六点后路边停车免费。</span></address>
+      <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=George+Town+Penang" target="_blank" rel="noopener"><span lang="en">Open in Google Maps</span><span lang="zh">用 Google 地图导航</span></a>
+    </div>
+    <form id="book" novalidate>
+      <h2><span lang="en">Book a table</span><span lang="zh">订位</span></h2>
+      <label class="full" for="b-name"><span lang="en">Your name</span><span lang="zh">怎么称呼</span><input id="b-name" autocomplete="name" maxlength="40"></label>
+      <label for="b-date"><span lang="en">Day</span><span lang="zh">日期</span><input id="b-date" type="date"></label>
+      <label for="b-time"><span lang="en">Time</span><span lang="zh">时间</span><select id="b-time"></select></label>
+      <label for="b-pax"><span lang="en">People</span><span lang="zh">人数</span><input id="b-pax" type="number" inputmode="numeric" min="1" max="32" value="2"></label>
+      <label for="b-note"><span lang="en">Anything we should know?</span><span lang="zh">有什么要交代？</span><textarea id="b-note" rows="1" maxlength="160"></textarea></label>
+      <p class="say-it" id="b-text" aria-live="polite"></p>
+      <p class="warn" id="b-warn" role="alert" hidden></p>
+      <a class="btn" id="b-send" target="_blank" rel="noopener"><span lang="en">Send this on WhatsApp</span><span lang="zh">用 WhatsApp 发出</span></a>
+      <p class="hint"><span lang="en">Your table is held once we reply. No deposit, no app to install.</span><span lang="zh">我们回复后就算订好。不用订金，也不用装 app。</span></p>
+    </form>
+  </div>
+</section>
+
+<section class="owner" id="owner">
+  <div class="wrap">
+    <div>
+      <h2><span lang="en">For restaurant owners: change a price here and watch the menu follow</span><span lang="zh">给餐馆老板：<wbr>在这里改个价钱，<wbr>看菜单跟着变</span></h2>
+      <p><span lang="en">This part is only in the sample. It shows how you would run the site yourself: the menu is a simple list on your phone. Change a price or tick “sold out”, and guests see it.</span><span lang="zh">这一块只有样板里才有，让你看看以后怎么自己管网站：菜单就是手机上的一张表。改价钱，或者勾「卖完」，客人马上看到。</span></p>
+      <p><span lang="en">Too busy? Send us a WhatsApp and we change it for you.</span><span lang="zh">忙不过来？发个 WhatsApp 给我们，我们替你改。</span></p>
+      <a class="btn" href="#menu"><span lang="en">Look at the menu</span><span lang="zh">回去看菜单</span></a>
+    </div>
+    <div class="phone"><div class="sheet" id="sheet"></div></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="img/flower.svg" alt=""><span>Nona Telang<small>蓝花娘惹</small></span></a>
+    <p><span lang="en">Sample website by ACHENG STUDIO. The restaurant, its address and its story are made up, and the dishes are drawn. On your site they would be your own photos.</span><span lang="zh">ACHENG STUDIO 制作的样板网站。餐馆、地址和故事都是虚构的，菜是画的。换成你的店，就用你自己的照片。</span></p>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Quick links">
+  <a href="#menu"><span lang="en">Menu</span><span lang="zh">菜单</span></a>
+  <a href="#book"><span lang="en">Book a table</span><span lang="zh">订位</span></a>
+  <a href="#visit"><span lang="en">Find us</span><span lang="zh">怎么去</span></a>
+</nav>
+
+<!-- the last saved menu, shown if the sheet cannot be reached; refreshed by src/sync.mjs -->
+<script type="text/csv" id="menu-copy">
+id,section,name_en,name_zh,desc_en,desc_zh,price,tags,sold_out
+nasi-telang,rice,Nasi telang set,蓝花饭套餐,"Butterfly-pea rice with sambal prawns, half an egg, cucumber and calamansi","蝶豆花煮的蓝饭，配参巴虾、半颗蛋、黄瓜和酸柑",24.90,spicy,no
+laksa,rice,Laksa lemak,椰浆叻沙,"Coconut broth, rice noodles, prawns, tofu puffs and torch ginger","椰浆汤、粗米粉、虾、豆卜，撒上姜花",19.90,spicy,no
+nasi-ulam,rice,Nasi ulam,香草拌饭,"Cold rice tossed with eleven finely cut herbs and toasted coconut","凉饭拌十一种细切香草，加炒香的椰丝",17.90,veg,no
+mee-siam,rice,Mee siam,暹罗米粉,"Rice vermicelli fried in tamarind and soybean paste, with egg and chives","亚参和豆酱炒的细米粉，配蛋和韭菜",15.90,spicy,no
+kapitan,pot,Chicken kapitan,甲必丹咖喱鸡,"Two drumsticks in a thick lime-leaf and candlenut curry, with potato","两只鸡腿，疯柑叶和石栗熬的浓咖喱，加马铃薯",28.90,spicy,no
+asam-prawns,pot,Asam prawns,亚参虾,"Six large prawns fried in tamarind until the shells catch","六只大虾裹上亚参汁，煎到虾壳微焦",36.90,,no
+pongteh,pot,Ayam pongteh,豆酱焖鸡,"Chicken braised with fermented soybean, shiitake and potato","豆酱焖鸡，加香菇和马铃薯",27.90,,no
+chap-chye,pot,Nyonya chap chye,娘惹杂菜,"Cabbage, glass noodles, mushroom, carrot and tofu puffs","包菜、冬粉、香菇、木耳、红萝卜和豆卜",18.90,veg,no
+jiu-hu-char,small,Jiu hu char,鱿鱼炒沙葛,"Shredded yam bean and dried squid, wrapped in lettuce","沙葛丝炒鱿鱼丝，用生菜包着吃",16.90,,no
+pie-tee,small,Pie tee,小金杯,"Four crisp cups filled with braised yam bean, a prawn on each","四个脆杯，装焖沙葛，每杯一只虾",14.90,,no
+acar,small,Acar awak,娘惹阿杂,"Pickled cucumber, carrot and pineapple with peanut and sesame","腌黄瓜、红萝卜和黄梨，拌花生和芝麻",8.90,veg spicy,no
+kuih,sweet,Kuih plate,娘惹糕拼盘,"Kuih lapis, seri muka, pulut tai tai, ang ku and onde-onde","千层糕、香兰糯米糕、蓝花糯米糕、红龟糕和椰糖丸",15.90,veg,no
+cendol,sweet,Cendol,煎蕊,"Pandan jelly, palm sugar, coconut milk and red beans over ice","香兰粉条、椰糖、椰浆和红豆，加冰",9.90,veg,no
+pea-soda,sweet,Blue pea soda,蓝花酸柑苏打,"Butterfly pea, calamansi and soda. Stir it and it turns purple","蝶豆花、酸柑和苏打水，搅一搅会变紫",11.90,veg,no
+</script>
+<script src="site.js"></script>
+</body>
+</html>
